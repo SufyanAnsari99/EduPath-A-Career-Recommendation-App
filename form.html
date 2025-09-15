@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Career Form</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h2>Rate Your Interest in Each Subject (1–10)</h2>
+    <form method="POST" action="/result">
+        <input type="number" name="maths" placeholder="Mathematics" required min="1" max="10"><br>
+        <input type="number" name="physics" placeholder="Physics" required min="1" max="10"><br>
+        <input type="number" name="chemistry" placeholder="Chemistry" required min="1" max="10"><br>
+        <input type="number" name="biology" placeholder="Biology" required min="1" max="10"><br>
+        <input type="number" name="english" placeholder="English" required min="1" max="10"><br>
+        <input type="number" name="cs" placeholder="Computer Science" required min="1" max="10"><br>
+        <input type="number" name="economics" placeholder="Economics" required min="1" max="10"><br>
+        <input type="number" name="psychology" placeholder="Psychology" required min="1" max="10"><br>
+        <input type="number" name="history" placeholder="History" required min="1" max="10"><br>
+        <input type="number" name="business" placeholder="Business Studies" required min="1" max="10"><br>
+        <button type="submit">Submit</button>
+    </form>
+</div>
+</body>
+</html>

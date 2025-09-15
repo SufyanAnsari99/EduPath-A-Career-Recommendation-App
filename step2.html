@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Step 2 - Career Recommender</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <div class="box">
+        <h2>Tell us more (1–10)</h2>
+        <form action="/result" method="POST">
+            <label>Logic</label><input type="number" name="feature6" min="1" max="10" required><br>
+            <label>Creativity</label><input type="number" name="feature7" min="1" max="10" required><br>
+            <label>Communication</label><input type="number" name="feature8" min="1" max="10" required><br>
+            <label>Problem Solving</label><input type="number" name="feature9" min="1" max="10" required><br>
+            <label>Leadership</label><input type="number" name="feature10" min="1" max="10" required><br>
+            <button type="submit">See Result</button>
+        </form>
+    </div>
+</body>
+</html>

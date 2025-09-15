@@ -1,0 +1,90 @@
+<!-- templates/form.html -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Career Recommendation Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #74ebd5, #ACB6E5);
+            color: #333;
+            padding: 40px;
+        }
+        h1 {
+            text-align: center;
+        }
+        form {
+            background: white;
+            padding: 30px;
+            max-width: 500px;
+            margin: auto;
+            border-radius: 15px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+            animation: slideIn 0.6s ease;
+        }
+        label, input {
+            display: block;
+            width: 100%;
+            margin: 15px 0;
+        }
+        input {
+            padding: 10px;
+            border: 1px solid #aaa;
+            border-radius: 8px;
+        }
+        button {
+            padding: 10px;
+            width: 100%;
+            background-color: #4CAF50;
+            color: white;
+            font-size: 16px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        @keyframes slideIn {
+            from {opacity: 0; transform: translateY(20px);}
+            to {opacity: 1; transform: translateY(0);}
+        }
+    </style>
+</head>
+<body>
+    <h1>Career Prediction Form</h1>
+    <form action="/result" method="POST">
+        <label>Math</label>
+        <input type="number" name="math" required>
+
+        <label>Physics</label>
+        <input type="number" name="physics" required>
+
+        <label>Chemistry</label>
+        <input type="number" name="chemistry" required>
+
+        <label>English</label>
+        <input type="number" name="english" required>
+
+        <label>Computer</label>
+        <input type="number" name="computer" required>
+
+        <label>Reasoning</label>
+        <input type="number" name="reasoning" required>
+
+        <label>General Knowledge</label>
+        <input type="number" name="gk" required>
+
+        <label>Coding</label>
+        <input type="number" name="coding" required>
+
+        <label>Biology</label>
+        <input type="number" name="bio" required>
+
+        <label>Business Aptitude</label>
+        <input type="number" name="business" required>
+
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>

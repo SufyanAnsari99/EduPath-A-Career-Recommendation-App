@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Career Results</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h2>Your Career Recommendations</h2>
+    <ul>
+        {% for career in careers %}
+            <li>{{ career }}</li>
+        {% endfor %}
+    </ul>
+</div>
+</body>
+</html>
